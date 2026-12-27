@@ -2,6 +2,8 @@
 
 Projekt do modelowania danych Google Analytics 4 (GA4) w BigQuery. Udostępnia zestaw zmaterializowanych tabel SQLx (Dataform) które spłaszczają surowe dane `events_*` z GA4 do czytelnej struktury gotowej do analizy i raportowania.
 
+> **Status:** projekt ukończony, nie jest już rozwijany.
+
 Główne tabele: sesje z atrybucją (first-click, last-non-direct, linear), transakcje, produkty. Model danych jest gotowy do podłączenia pod BI (Looker Studio, Metabase, Power BI).
 
 ---
